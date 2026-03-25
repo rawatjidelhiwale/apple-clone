@@ -99,6 +99,42 @@ nav .navbar a {
   text-decoration: none;
   color: white;
 }
+nav .navbar .hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: white;
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  z-index: 1000;
+}
+.mobile-menu.active {
+  display: flex;
+}
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+}
+.close-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
 nav .under-nav {
   padding: 18px;
   background-color: rgb(43, 42, 42);
@@ -1050,11 +1086,9 @@ main .comparison-part .ending-comparison a :hover {
     order: 3;
     display: inline;
   }
-  nav .navbar::after {
-    content: "☰";
-    font-size: 24px;
+  nav .navbar .hamburger {
+    display: block;
     order: 4;
-    cursor: pointer;
   }
   nav .under-nav {
     padding: 12px;
